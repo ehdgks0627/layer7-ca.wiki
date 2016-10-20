@@ -1,0 +1,39 @@
+Welcome to the layer7-ca wiki!
+
+SQL
+```sql
+CREATE TABLE `user`(
+`id` VARCHAR(32) NOT NULL,
+`pw` VARCHAR(32) NOT NULL,
+`닉네임` VARCHAR(32) NOT NULL
+)ENGINE=InnoDB;
+
+CREATE TABLE `character`(
+`id` INTEGER NOT NULL,
+`x` INTEGER NOT NULL,
+`y` INTEGER NOT NULL,
+`power` INTEGER NOT NULL,
+`vehicle` INTEGER NOT NULL,
+`boubled` BOOL NOT NULL,
+`lived` BOOL NOT NULL
+)ENGINE=InnoDB;
+
+CREATE TABLE `item`(
+`x` INTEGER NOT NULL,
+`y` INTEGER NOT NULL,
+`type` INTEGER NOT NULL,
+`ate` BOOL NOT NULL
+)ENGINE=InnoDB;
+
+CREATE TABLE `bubble`(
+`x` INTEGER NOT NULL,
+`y` INTEGER NOT NULL,
+`lived` BOOL NOT NULL
+)ENGINE=InnoDB;
+
+CREATE TABLE `room`(
+`max` INTEGER NOT NULL,
+`now` INTEGER NOT NULL,
+`started` BOOL NOT NULL
+)ENGINE=InnoDB;
+```
