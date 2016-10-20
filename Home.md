@@ -1,7 +1,16 @@
 Welcome to the layer7-ca wiki!
 
 #SQL
+##all return result ended with '@'
+
 ###ca2016
+
+key = 개인 식별 고유 번호
+pr_key = 아이템 식별 고유 번호
+itype = 아이템 종류
+bu_key = 물방울 식별 고유 번호
+room = 방 식별 고유 번호
+
 ```sql
 CREATE TABLE `user`(
 `key` INTEGER NOT NULL AUTO_INCREMENT,
@@ -23,16 +32,22 @@ CREATE TABLE `character`(
 )ENGINE=InnoDB;
 
 CREATE TABLE `item`(
+`pr_key` INTEGER NOT NULL AUTO_INCREMENT,
+`room` INTEGER NOT NULL,
 `x` INTEGER NOT NULL,
 `y` INTEGER NOT NULL,
-`type` INTEGER NOT NULL,
-`ate` BOOL NOT NULL
+`itype` INTEGER NOT NULL,
+`ate` BOOL NOT NULL,
+PRIMARY KEY (`pr_key`)
 )ENGINE=InnoDB;
 
 CREATE TABLE `bubble`(
+`bu_key` INTEGER NOT NULL AUTO_INCREMENT,
+`room` INTEGER NOT NULL,
 `x` INTEGER NOT NULL,
 `y` INTEGER NOT NULL,
-`lived` BOOL NOT NULL
+`lived` BOOL NOT NULL,
+PRIMARY KEY (`bu_key`)
 )ENGINE=InnoDB;
 
 CREATE TABLE `room`(
@@ -101,14 +116,28 @@ return : 1 or 0
 data : type=delete;key=( );
 return : 1 or 0
 ================================
-server/item.php?room_id=( )
+server/item.php?
 method : post
 
-return : x=( )-y=( )-type=( )-ate=( );
+data : type=create;room=( );x=( );y=( );itype=( );
+return : pr_key or 0
+
+data : type=list;room=( );
+return : x=( )-y=( )-itype=( )-ate=( );
+
+data : type=query;ate=( );pr_key( );
+return : 1 or 0
 ================================
 server/bubble.php?room_id=( )
-method : get
+method : post
 
-return : x=( )-y=( )-power=( )-lived=( );
-all return result ended with '@'
+data : type=create;room=( );x=( );y=( )
+return : bu_key or 0
+
+data : type=list;room=( );
+return : x=( )-y=( )-ate=( );
+
+data : type=query;ate=( );bu_key( );
+return : 1 or 0
+
 </code></pre>
