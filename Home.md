@@ -1,9 +1,8 @@
 Welcome to the layer7-ca wiki!
 
 #SQL
-###ca2016 DB
->```sql
-
+###ca2016
+```sql
 CREATE TABLE `user`(
 `id` VARCHAR(32) NOT NULL,
 `pw` VARCHAR(32) NOT NULL,
@@ -39,7 +38,7 @@ CREATE TABLE `room`(
 `now` INTEGER NOT NULL,
 `started` BOOL NOT NULL
 )ENGINE=InnoDB;
-<
+
 ```
 <br>
 #API
