@@ -2,6 +2,8 @@ Welcome to the layer7-ca wiki!
 
 SQL
 ```sql
+ca2016 DB
+>
 CREATE TABLE `user`(
 `id` VARCHAR(32) NOT NULL,
 `pw` VARCHAR(32) NOT NULL,
@@ -37,4 +39,49 @@ CREATE TABLE `room`(
 `now` INTEGER NOT NULL,
 `started` BOOL NOT NULL
 )ENGINE=InnoDB;
+<
 ```
+<br>
+API
+<pre><code>
+================================
+usage : server/login.php
+method : post
+
+data : id=( );pw=( );
+return : 1 or 0 (success, failure)
+================================
+usage : server/room.php
+method : post
+
+data : type=list
+return : id-max-now-started;...
+
+data : type=join;id=( );
+return : 1 or 0
+
+data : type=leave;id=( );
+return : 1 or 0
+
+data : type=create;
+return : 1 or 0
+
+data : type=destroy;id=( );
+return : 1 or 0
+================================
+usage : server/character.php?room_id=( )
+method : get
+
+return : id=( );lived=( );/*lived if False, than pass*/x=( );y=( );power=( );vehicle=( );boubled=( );
+================================
+server/item.pho?room_id=( )
+method : get
+
+return : x=( );y=( );type=( );ate=( );
+================================
+server/bubble.php?room_id=( )
+method : get
+
+return : x=( );y=( );power=( );lived=( );
+all return result ended with '@'
+</code></pre>
