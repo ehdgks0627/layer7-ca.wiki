@@ -89,14 +89,20 @@ return : nickname-nickname;...
 usage : server/character.php?
 method : post
 
-data : type=create;id=( );
+data : type=create;key=( )-room=( )-x=( )-y=( )-power=( )-vehicle=( )-boubled=( )-lived=( );... #vehicle 코드 정의 필요
 return 1 or 0
 
-data : type=
-return : key=( )-lived=( );/*lived if False, than pass*/x=( )-y=( )-power=( )-vehicle=( )-boubled=( );
+data : type=list;
+return : key=( )-lived=( )-x=( )-y=( )-power=( )-vehicle=( )-boubled=( );
+
+data : type=query;key=( );x=( );y=( );power=( );vehicle=( );boubled=( );lived=( );
+return : 1 or 0
+
+data : type=delete;key=( );
+return : 1 or 0
 ================================
 server/item.php?room_id=( )
-method : get
+method : post
 
 return : x=( )-y=( )-type=( )-ate=( );
 ================================
