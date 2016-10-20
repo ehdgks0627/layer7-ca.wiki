@@ -5,7 +5,7 @@ SQL
 CREATE TABLE `user`(
 `id` VARCHAR(32) NOT NULL,
 `pw` VARCHAR(32) NOT NULL,
-`닉네임` VARCHAR(32) NOT NULL
+`nick_name` VARCHAR(32) NOT NULL
 )ENGINE=InnoDB;
 
 CREATE TABLE `character`(
@@ -32,6 +32,7 @@ CREATE TABLE `bubble`(
 )ENGINE=InnoDB;
 
 CREATE TABLE `room`(
+`id` INTEGER NOT NULL,
 `max` INTEGER NOT NULL,
 `now` INTEGER NOT NULL,
 `started` BOOL NOT NULL
