@@ -33,12 +33,17 @@ CREATE TABLE `bubble`(
 )ENGINE=InnoDB;
 
 CREATE TABLE `room`(
-`id` INTEGER NOT NULL,
+`id` INTEGER NOT NULL AUTO_INCREMENT,
 `max` INTEGER NOT NULL,
 `now` INTEGER NOT NULL,
-`started` BOOL NOT NULL
+`started` BOOL NOT NULL,
+PRIMARY KEY (ID)
 )ENGINE=InnoDB;
 
+###rooms
+CREATE TABLE `room_{room_id}`(
+`user` VARCHAR(32) NOT NULL
+)ENGINE=InnoDB;
 ```
 <br>
 #API
