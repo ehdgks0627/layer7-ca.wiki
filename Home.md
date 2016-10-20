@@ -2,8 +2,7 @@ Welcome to the layer7-ca wiki!
 
 #SQL
 ###ca2016 DB
->
-```sql
+>```sql
 
 CREATE TABLE `user`(
 `id` VARCHAR(32) NOT NULL,
