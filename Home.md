@@ -5,11 +5,11 @@ Welcome to the layer7-ca wiki!
 
 ###ca2016
 
-key = 개인 식별 고유 번호
-pr_key = 아이템 식별 고유 번호
-itype = 아이템 종류
-bu_key = 물방울 식별 고유 번호
-room = 방 식별 고유 번호
+1.key = 개인 식별 고유 번호
+2.pr_key = 아이템 식별 고유 번호
+3.itype = 아이템 종류
+4.bu_key = 물방울 식별 고유 번호
+5.room = 방 식별 고유 번호
 
 ```sql
 CREATE TABLE `user`(
