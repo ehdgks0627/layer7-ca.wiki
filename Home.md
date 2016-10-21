@@ -69,7 +69,7 @@ CREATE TABLE `room_{room_id}`(
 usage : server/register.php
 method : post
 
-data : id=( );pw=( );
+data : id=( );pw=( );nickname=( );
 return : 1 or 0 (success, failure)
 ================================
 usage : server/login.php
