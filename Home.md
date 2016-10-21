@@ -1,69 +1,8 @@
 Welcome to the layer7-ca wiki!
 
-#SQL
+
 ##all return result ended with '@'
 
-###ca2016
-1. key = 개인 식별 고유 번호
-2. pr_key = 아이템 식별 고유 번호
-3. itype = 아이템 종류
-4. bu_key = 물방울 식별 고유 번호
-5. room = 방 식별 고유 번호
-
-```sql
-CREATE TABLE `user`(
-`key` INTEGER NOT NULL AUTO_INCREMENT,
-`id` VARCHAR(32) NOT NULL,
-`pw` VARCHAR(32) NOT NULL,
-`nick_name` VARCHAR(32) NOT NULL,
-PRIMARY KEY (`key`)
-)ENGINE=InnoDB;
-
-CREATE TABLE `character`(
-`key` INTEGER NOT NULL,
-`room` INTEGER NOT NULL,
-`x` INTEGER NOT NULL,
-`y` INTEGER NOT NULL,
-`power` INTEGER NOT NULL,
-`vehicle` INTEGER NOT NULL,
-`boubled` BOOL NOT NULL,
-`lived` BOOL NOT NULL
-)ENGINE=InnoDB;
-
-CREATE TABLE `item`(
-`pr_key` INTEGER NOT NULL AUTO_INCREMENT,
-`room` INTEGER NOT NULL,
-`x` INTEGER NOT NULL,
-`y` INTEGER NOT NULL,
-`itype` INTEGER NOT NULL,
-`ate` BOOL NOT NULL,
-PRIMARY KEY (`pr_key`)
-)ENGINE=InnoDB;
-
-CREATE TABLE `bubble`(
-`bu_key` INTEGER NOT NULL AUTO_INCREMENT,
-`room` INTEGER NOT NULL,
-`x` INTEGER NOT NULL,
-`y` INTEGER NOT NULL,
-`lived` BOOL NOT NULL,
-PRIMARY KEY (`bu_key`)
-)ENGINE=InnoDB;
-
-CREATE TABLE `room`(
-`id` INTEGER NOT NULL AUTO_INCREMENT,
-`owner` VARCHAR(32) NOT NULL,
-`max` INTEGER NOT NULL,
-`now` INTEGER NOT NULL,
-`started` BOOL NOT NULL,
-PRIMARY KEY (`id`)
-)ENGINE=InnoDB;
-
-###rooms
-CREATE TABLE `room_{room_id}`(
-`user` VARCHAR(32) NOT NULL
-)ENGINE=InnoDB;
-```
-<br>
 #API
 <pre><code>
 usage : server/register.php
@@ -138,5 +77,66 @@ return : x=( )-y=( )-ate=( );
 
 data : type=query;ate=( );bu_key( );
 return : 1 or 0
-
 </code></pre>
+
+#SQL
+###ca2016
+1. key = 개인 식별 고유 번호
+2. pr_key = 아이템 식별 고유 번호
+3. itype = 아이템 종류
+4. bu_key = 물방울 식별 고유 번호
+5. room = 방 식별 고유 번호
+
+```sql
+CREATE TABLE `user`(
+`key` INTEGER NOT NULL AUTO_INCREMENT,
+`id` VARCHAR(32) NOT NULL,
+`pw` VARCHAR(32) NOT NULL,
+`nick_name` VARCHAR(32) NOT NULL,
+PRIMARY KEY (`key`)
+)ENGINE=InnoDB;
+
+CREATE TABLE `character`(
+`key` INTEGER NOT NULL,
+`room` INTEGER NOT NULL,
+`x` INTEGER NOT NULL,
+`y` INTEGER NOT NULL,
+`power` INTEGER NOT NULL,
+`vehicle` INTEGER NOT NULL,
+`boubled` BOOL NOT NULL,
+`lived` BOOL NOT NULL
+)ENGINE=InnoDB;
+
+CREATE TABLE `item`(
+`pr_key` INTEGER NOT NULL AUTO_INCREMENT,
+`room` INTEGER NOT NULL,
+`x` INTEGER NOT NULL,
+`y` INTEGER NOT NULL,
+`itype` INTEGER NOT NULL,
+`ate` BOOL NOT NULL,
+PRIMARY KEY (`pr_key`)
+)ENGINE=InnoDB;
+
+CREATE TABLE `bubble`(
+`bu_key` INTEGER NOT NULL AUTO_INCREMENT,
+`room` INTEGER NOT NULL,
+`x` INTEGER NOT NULL,
+`y` INTEGER NOT NULL,
+`lived` BOOL NOT NULL,
+PRIMARY KEY (`bu_key`)
+)ENGINE=InnoDB;
+
+CREATE TABLE `room`(
+`id` INTEGER NOT NULL AUTO_INCREMENT,
+`owner` VARCHAR(32) NOT NULL,
+`max` INTEGER NOT NULL,
+`now` INTEGER NOT NULL,
+`started` BOOL NOT NULL,
+PRIMARY KEY (`id`)
+)ENGINE=InnoDB;
+
+###rooms
+CREATE TABLE `room_{room_id}`(
+`user` VARCHAR(32) NOT NULL
+)ENGINE=InnoDB;
+```
