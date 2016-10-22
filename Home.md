@@ -63,9 +63,9 @@ data : type=create;id=( );x=( );y=( );itype=( );
 return : pr_key=( ) or 0
 
 data : type=list;id=( );
-return : x=( )-y=( )-itype=( )-ate=( );
+return : pr_key=( )-x=( )-y=( )-itype=( )-ate=( );
 
-data : type=update;ate=( );pr_key=( );
+data : type=update;pr_key=( );ate=( );
 return : 1 or 0
 ================================
 server/bubble.php?room_id=( )
@@ -75,7 +75,7 @@ data : type=create;id=( );x=( );y=( )
 return : bu_key=( ) or 0
 
 data : type=list;id=( );
-return : x=( )-y=( )-lived=( );
+return : bu_key=( )-x=( )-y=( )-lived=( );
 
 data : type=update;lived=( );bu_key( );
 return : 1 or 0
