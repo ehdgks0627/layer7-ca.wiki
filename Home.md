@@ -29,10 +29,10 @@ method : post
 data : type=list
 return : id=( )-pw=( )-owner=( )-max=( )-now=( )-started=( );... #pw 는 1 or 0 으로 비밀방인지 체크
 
-data : type=join;nickname=( );key=( );id=( );pw=( ); #pw는 선택
+data : type=join;id=( );key=( );nickname=( );pw=( ); #pw는 선택
 return : 1 or 0
 
-data : type=leave;nickname=( );key=( );id=( );
+data : type=leave;id=( );key=( );nickname=( );
 return : 1 or 0
 
 data : type=create;max=( );owner=( );pw=( ); #pw는 선택
@@ -47,13 +47,13 @@ return : nickname=( );...
 usage : server/character.php?
 method : post
 
-data : type=create;key=( )-id=( )-x=( )-y=( )-power=( );...
+data : type=create;id=( );key=( );x=( );y=( );power=( );
 return 1 or 0
 
 data : type=list;id=( );
 return : key=( )-lived=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( );
 
-data : type=update;key=( );x=( );y=( );power=( );vehicle=( );bubbled=( );lived=( );id=( ); #vehicle 코드 정의 필요
+data : type=update;id=( );key=( );x=( );y=( );power=( );vehicle=( );bubbled=( );lived=( ); #vehicle 코드 정의 필요
 return : 1 or 0
 ================================
 server/item.php?
@@ -77,7 +77,7 @@ return : bu_key=( ) or 0
 data : type=list;id=( );
 return : bu_key=( )-x=( )-y=( )-lived=( );
 
-data : type=update;lived=( );bu_key( );
+data : type=update;bu_key( );lived=( );
 return : 1 or 0
 </code></pre>
 
