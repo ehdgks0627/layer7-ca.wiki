@@ -41,13 +41,13 @@ return : nickname=( );...
 usage : server/character.php?
 method : post
 
-data : type=create;key=( )-room=( )-x=( )-y=( )-power=( )-vehicle=( )-boubled=( )-lived=( );... #vehicle 코드 정의 필요
+data : type=create;key=( )-room=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( )-lived=( );... #vehicle 코드 정의 필요
 return 1 or 0
 
 data : type=list;
-return : key=( )-lived=( )-x=( )-y=( )-power=( )-vehicle=( )-boubled=( );
+return : key=( )-lived=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( );
 
-data : type=query;key=( );x=( );y=( );power=( );vehicle=( );boubled=( );lived=( );
+data : type=query;key=( );x=( );y=( );power=( );vehicle=( );bubbled=( );lived=( );
 return : 1 or 0
 
 data : type=delete;key=( );
@@ -102,7 +102,7 @@ CREATE TABLE `character`(
 `y` INTEGER NOT NULL,
 `power` INTEGER NOT NULL,
 `vehicle` INTEGER NOT NULL,
-`boubled` BOOL NOT NULL,
+`bubbled` BOOL NOT NULL,
 `lived` BOOL NOT NULL
 )ENGINE=InnoDB;
 
