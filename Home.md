@@ -30,13 +30,13 @@ data : type=leave;nickname=( );key=( );
 return : 1 or 0
 
 data : type=create;max=( );owner=( );
-return : id or 0
+return : id=( ) or 0
 
 data : type=destroy;id=( );
 return : 1 or 0
 
 data : type=user_list;
-return : nickname;...
+return : nickname=( );...
 ================================
 usage : server/character.php?
 method : post
@@ -57,7 +57,7 @@ server/item.php?
 method : post
 
 data : type=create;room=( );x=( );y=( );itype=( );
-return : pr_key or 0
+return : pr_key=( ) or 0
 
 data : type=list;room=( );
 return : x=( )-y=( )-itype=( )-ate=( );
@@ -69,7 +69,7 @@ server/bubble.php?room_id=( )
 method : post
 
 data : type=create;room=( );x=( );y=( )
-return : bu_key or 0
+return : bu_key=( ) or 0
 
 data : type=list;room=( );
 return : x=( )-y=( )-ate=( );
