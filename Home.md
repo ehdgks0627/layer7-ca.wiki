@@ -5,10 +5,10 @@ Welcome to the layer7-ca project!
 #API
 
 1. key = 개인 식별 고유 번호
-2. pr_key = 아이템 식별 고유 번호
-3. itype = 아이템 종류
-4. bu_key = 물방울 식별 고유 번호
-5. id= 방 식별 고유 번호
+2. id= 방 식별 고유 번호
+3. bu_key = 물방울 식별 고유 번호
+4. pr_key = 아이템 식별 고유 번호
+5. itype = 아이템 종류
 
 <pre><code>
 usage : server/register.php
