@@ -42,7 +42,7 @@ return : nickname=( );...
 usage : server/character.php?
 method : post
 
-data : type=create;key=( )-room=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( )-lived=( );... #vehicle 코드 정의 필요
+data : type=create;key=( )-id=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( )-lived=( );... #vehicle 코드 정의 필요
 return 1 or 0
 
 data : type=list;
@@ -57,10 +57,10 @@ return : 1 or 0
 server/item.php?
 method : post
 
-data : type=create;room=( );x=( );y=( );itype=( );
+data : type=create;id=( );x=( );y=( );itype=( );
 return : pr_key=( ) or 0
 
-data : type=list;room=( );
+data : type=list;id=( );
 return : x=( )-y=( )-itype=( )-ate=( );
 
 data : type=query;ate=( );pr_key=( );
@@ -69,10 +69,10 @@ return : 1 or 0
 server/bubble.php?room_id=( )
 method : post
 
-data : type=create;room=( );x=( );y=( )
+data : type=create;id=( );x=( );y=( )
 return : bu_key=( ) or 0
 
-data : type=list;room=( );
+data : type=list;id=( );
 return : x=( )-y=( )-ate=( );
 
 data : type=query;ate=( );bu_key( );
@@ -85,7 +85,7 @@ return : 1 or 0
 2. pr_key = 아이템 식별 고유 번호
 3. itype = 아이템 종류
 4. bu_key = 물방울 식별 고유 번호
-5. room = 방 식별 고유 번호
+5. id= 방 식별 고유 번호
 
 ```sql
 CREATE TABLE `user`(
@@ -98,7 +98,7 @@ PRIMARY KEY (`key`)
 
 CREATE TABLE `character`(
 `key` INTEGER NOT NULL,
-`room` INTEGER NOT NULL,
+`id` INTEGER NOT NULL,
 `x` INTEGER NOT NULL,
 `y` INTEGER NOT NULL,
 `power` INTEGER NOT NULL,
@@ -109,7 +109,7 @@ CREATE TABLE `character`(
 
 CREATE TABLE `item`(
 `pr_key` INTEGER NOT NULL AUTO_INCREMENT,
-`room` INTEGER NOT NULL,
+`id` INTEGER NOT NULL,
 `x` INTEGER NOT NULL,
 `y` INTEGER NOT NULL,
 `itype` INTEGER NOT NULL,
@@ -119,7 +119,7 @@ PRIMARY KEY (`pr_key`)
 
 CREATE TABLE `bubble`(
 `bu_key` INTEGER NOT NULL AUTO_INCREMENT,
-`room` INTEGER NOT NULL,
+`id` INTEGER NOT NULL,
 `x` INTEGER NOT NULL,
 `y` INTEGER NOT NULL,
 `lived` BOOL NOT NULL,
