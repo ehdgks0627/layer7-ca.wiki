@@ -1,9 +1,15 @@
-Welcome to the layer7-ca wiki!
-
+Welcome to the layer7-ca project!
 
 ##all return result ended with '@'
 
 #API
+
+1. key = 개인 식별 고유 번호
+2. pr_key = 아이템 식별 고유 번호
+3. itype = 아이템 종류
+4. bu_key = 물방울 식별 고유 번호
+5. id= 방 식별 고유 번호
+
 <pre><code>
 usage : server/register.php
 method : post
@@ -17,7 +23,6 @@ method : post
 data : id=( );pw=( );
 return : key=( )-nickname=( ) or 0
 ================================
-#id = 방 고유 번호, key = 유저 고유 번호
 usage : server/room.php
 method : post
 
@@ -81,11 +86,6 @@ return : 1 or 0
 
 #SQL
 ###ca2016
-1. key = 개인 식별 고유 번호
-2. pr_key = 아이템 식별 고유 번호
-3. itype = 아이템 종류
-4. bu_key = 물방울 식별 고유 번호
-5. id= 방 식별 고유 번호
 
 ```sql
 CREATE TABLE `user`(
