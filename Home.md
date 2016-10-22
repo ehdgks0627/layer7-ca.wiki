@@ -15,7 +15,7 @@ usage : server/login.php
 method : post
 
 data : id=( );pw=( );
-return : key=( )-nickname( ) or 0
+return : key=( )-nickname=( ) or 0
 ================================
 usage : server/room.php
 method : post
@@ -62,7 +62,7 @@ return : pr_key or 0
 data : type=list;room=( );
 return : x=( )-y=( )-itype=( )-ate=( );
 
-data : type=query;ate=( );pr_key( );
+data : type=query;ate=( );pr_key=( );
 return : 1 or 0
 ================================
 server/bubble.php?room_id=( )
