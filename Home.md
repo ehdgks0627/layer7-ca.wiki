@@ -53,7 +53,7 @@ return 1 or 0
 data : type=list;
 return : key=( )-lived=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( );
 
-data : type=query;key=( );x=( );y=( );power=( );vehicle=( );bubbled=( );lived=( );
+data : type=update;key=( );x=( );y=( );power=( );vehicle=( );bubbled=( );lived=( );
 return : 1 or 0
 
 data : type=delete;key=( );
@@ -68,7 +68,7 @@ return : pr_key=( ) or 0
 data : type=list;id=( );
 return : x=( )-y=( )-itype=( )-ate=( );
 
-data : type=query;ate=( );pr_key=( );
+data : type=update;ate=( );pr_key=( );
 return : 1 or 0
 ================================
 server/bubble.php?room_id=( )
@@ -80,7 +80,7 @@ return : bu_key=( ) or 0
 data : type=list;id=( );
 return : x=( )-y=( )-ate=( );
 
-data : type=query;ate=( );bu_key( );
+data : type=update;ate=( );bu_key( );
 return : 1 or 0
 </code></pre>
 
