@@ -37,7 +37,6 @@ return : 1 or 0
 
 data : type=user_list;
 return : nickname;...
-
 ================================
 usage : server/character.php?
 method : post
