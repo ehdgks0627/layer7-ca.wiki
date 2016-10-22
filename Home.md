@@ -17,16 +17,17 @@ method : post
 data : id=( );pw=( );
 return : key=( )-nickname=( ) or 0
 ================================
+#id = 방 고유 번호, key = 유저 고유 번호
 usage : server/room.php
 method : post
 
 data : type=list
 return : id=( )-pw=( )-owner=( )-max=( )-now=( )-started=( );... #pw 는 1 or 0 으로 비밀방인지 체크
 
-data : type=join;nickname=( );key=( );pw=( ); #pw는 선택
+data : type=join;nickname=( );key=( );id=( );pw=( ); #pw는 선택
 return : 1 or 0
 
-data : type=leave;nickname=( );key=( );
+data : type=leave;nickname=( );key=( );id=( );
 return : 1 or 0
 
 data : type=create;max=( );owner=( );pw=( ); #pw는 선택
@@ -35,7 +36,7 @@ return : id=( ) or 0
 data : type=destroy;id=( ); #방 인원이 전부 나갈때 호출
 return : 1 or 0
 
-data : type=user_list;
+data : type=user_list;id=( );
 return : nickname=( );...
 ================================
 usage : server/character.php?
