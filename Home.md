@@ -55,9 +55,6 @@ return : key=( )-lived=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( );
 
 data : type=update;key=( );x=( );y=( );power=( );vehicle=( );bubbled=( );lived=( );
 return : 1 or 0
-
-data : type=delete;key=( );
-return : 1 or 0
 ================================
 server/item.php?
 method : post
