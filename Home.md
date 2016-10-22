@@ -53,7 +53,7 @@ return 1 or 0
 data : type=list;id=( );
 return : key=( )-lived=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( );
 
-data : type=update;key=( );x=( );y=( );power=( );vehicle=( );bubbled=( );lived=( ); #vehicle 코드 정의 필요
+data : type=update;key=( );x=( );y=( );power=( );vehicle=( );bubbled=( );lived=( );id=( ); #vehicle 코드 정의 필요
 return : 1 or 0
 ================================
 server/item.php?
