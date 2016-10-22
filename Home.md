@@ -50,7 +50,7 @@ method : post
 data : type=create;key=( )-id=( )-x=( )-y=( )-power=( );...
 return 1 or 0
 
-data : type=list;
+data : type=list;id=( );
 return : key=( )-lived=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( );
 
 data : type=update;key=( );x=( );y=( );power=( );vehicle=( );bubbled=( );lived=( ); #vehicle 코드 정의 필요
