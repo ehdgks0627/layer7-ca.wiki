@@ -75,9 +75,9 @@ data : type=create;id=( );x=( );y=( )
 return : bu_key=( ) or 0
 
 data : type=list;id=( );
-return : x=( )-y=( )-ate=( );
+return : x=( )-y=( )-lived=( );
 
-data : type=update;ate=( );bu_key( );
+data : type=update;lived=( );bu_key( );
 return : 1 or 0
 </code></pre>
 
