@@ -47,7 +47,7 @@ return : nickname=( );...
 usage : server/character.php?
 method : post
 
-data : type=create;key=( )-id=( )-x=( )-y=( )-power=( )-vehicle=( )-bubbled=( )-lived=( );... #vehicle 코드 정의 필요
+data : type=create;key=( )-id=( )-x=( )-y=( )-power=( )-vehicle=( );... #vehicle 코드 정의 필요
 return 1 or 0
 
 data : type=list;
