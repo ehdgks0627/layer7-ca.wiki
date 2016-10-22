@@ -21,18 +21,18 @@ usage : server/room.php
 method : post
 
 data : type=list
-return : id-owner-max-now-started;...
+return : id=( )-pw=( )-owner=( )-max=( )-now=( )-started=( );... #pw 는 1 or 0 으로 비밀방인지 체크
 
-data : type=join;nickname=( );key=( );
+data : type=join;nickname=( );key=( );pw=( ); #pw는 선택
 return : 1 or 0
 
 data : type=leave;nickname=( );key=( );
 return : 1 or 0
 
-data : type=create;max=( );owner=( );
+data : type=create;max=( );owner=( );pw=( ); #pw는 선택
 return : id=( ) or 0
 
-data : type=destroy;id=( );
+data : type=destroy;id=( ); #방 인원이 전부 나갈때 호출
 return : 1 or 0
 
 data : type=user_list;
@@ -127,6 +127,7 @@ PRIMARY KEY (`bu_key`)
 
 CREATE TABLE `room`(
 `id` INTEGER NOT NULL AUTO_INCREMENT,
+`pw` VARCHAR(32),
 `owner` VARCHAR(32) NOT NULL,
 `max` INTEGER NOT NULL,
 `now` INTEGER NOT NULL,
