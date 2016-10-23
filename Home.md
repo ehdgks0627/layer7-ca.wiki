@@ -135,6 +135,6 @@ PRIMARY KEY (`id`)
 
 ###rooms
 CREATE TABLE `room_{room_id}`(
-`user` VARCHAR(32) NOT NULL
+`key` INTEGER NOT NULL
 )ENGINE=InnoDB;
 ```
